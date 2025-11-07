@@ -6,17 +6,11 @@ What I’m Learning
 
 - JavaScript – Still expanding my understanding (especially for GIS applications).
 
-- TensorFlow – Slowly but surely making sense.
-
-- BlenderGIS – Playing around with terrain modeling, visualization, and LiDAR point cloud modelling.
-
 What I’m Into
 
 - AI for geospatial analysis
 
 - Remote sensing & GIS development
-
-- Exploring ways to inspire and educate young people about Earth Observation and geospatial tech.
 
 Projects I’m Working On
 
