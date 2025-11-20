@@ -6,12 +6,6 @@ What I’m Learning
 
 - JavaScript – Still expanding my understanding (especially for GIS applications).
 
-What I’m Into
-
-- AI for geospatial analysis
-
-- Remote sensing & GIS development
-
 Projects I’m Working On
 
 - **Earth Observation Soundscapes** – Turning satellite data into music by mapping geospatial variables to pitch, rhythm, and instruments. (In Progress)
